@@ -6,16 +6,20 @@
   <title data-i18n="hero.title">Pseudo Generator</title>
   <meta name="description" content="Générateur de pseudo gratuit et sans inscription. Gaming, élite, dark, cute, funny — des milliers de combinaisons uniques en un clic.">
   <meta name="keywords" content="générateur de pseudo, pseudo gaming, nom d'utilisateur, username generator, pseudo gratuit">
+
   <!-- Open Graph -->
   <meta property="og:title" content="Pseudo Generator - Générateur de Pseudo Gratuit">
   <meta property="og:description" content="Trouvez le pseudo parfait pour le gaming, les réseaux sociaux et plus encore. 5 styles, des milliers de combinaisons.">
   <meta property="og:url" content="https://pseudo-generator.com">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
+
   <!-- Canonical -->
   <link rel="canonical" href="https://pseudo-generator.com">
+
   <!-- Google AdSense - insérer le code ici -->
   <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
@@ -24,6 +28,7 @@
     <button class="lang-btn" data-lang="fr" title="Français">🇫🇷</button>
     <button class="lang-btn" data-lang="en" title="English">🇬🇧</button>
   </div>
+
   <!-- Header -->
   <header>
     <div class="header-inner">
@@ -32,6 +37,85 @@
         <a href="/" class="active" data-i18n="nav.home">Accueil</a>
         <a href="/tools/character-name.html" data-i18n="nav.character-name">Nom Personnage</a>
         <a href="/tools/username-checker.html" data-i18n="nav.username-checker">Vérifier Pseudo</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <h1 data-i18n="hero.title">Générateur de Pseudo</h1>
+      <p data-i18n="hero.subtitle">Trouvez le pseudo parfait pour le gaming, les réseaux sociaux et plus encore. Cinq styles uniques, des milliers de combinaisons.</p>
+    </section>
+
+    <!-- Generator Card -->
+    <div class="card">
+      <h2 data-i18n="generate.title">Générateur de Pseudo</h2>
+      <form id="pseudo-form" onsubmit="return false;">
+        <div class="form-group">
+          <label data-i18n="generate.style">Style</label>
+          <div class="toggle-group">
+            <button type="button" class="toggle-btn active" name="style" data-value="gaming" data-i18n="generate.style.gaming">Gaming</button>
+            <button type="button" class="toggle-btn" name="style" data-value="elite" data-i18n="generate.style.elite">Élite</button>
+            <button type="button" class="toggle-btn" name="style" data-value="dark" data-i18n="generate.style.dark">Dark</button>
+            <button type="button" class="toggle-btn" name="style" data-value="cute" data-i18n="generate.style.cute">Cute</button>
+            <button type="button" class="toggle-btn" name="style" data-value="funny" data-i18n="generate.style.funny">Funny</button>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>
+              <input type="checkbox" id="numbers" style="accent-color: var(--accent); margin-right: 6px;">
+              <span data-i18n="generate.numbers">Ajouter des chiffres</span>
+            </label>
+          </div>
+          <div class="form-group">
+            <label data-i18n="generate.count">Nombre de pseudos</label>
+            <input type="number" id="count" value="10" min="1" max="50">
+          </div>
+          <div class="form-group" style="display: flex; align-items: flex-end;">
+            <button type="button" class="btn btn-primary" id="generate-btn" data-i18n="generate.btn">Générer</button>
+          </div>
+        </div>
+      </form>
+
+      <div id="pseudo-results" class="results-grid">
+        <p class="empty-state" data-i18n="generate.empty">Cliquez sur "Générer" pour créer des pseudos</p>
+      </div>
+    </div>
+
+    <!-- Features -->
+    <section>
+      <h2 style="text-align: center; color: var(--accent-light); margin-bottom: 8px;" data-i18n="features.title">Pourquoi utiliser notre générateur ?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="icon">🎲</div>
+          <h3 data-i18n="features.unique">Combinaisons Uniques</h3>
+          <p data-i18n="features.unique.desc">Des milliers de combinaisons à partir de préfixes et suffixes soigneusement sélectionnés.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">🎨</div>
+          <h3 data-i18n="features.styles">5 Styles Différents</h3>
+          <p data-i18n="features.styles.desc">Du gaming au cute, trouvez le style qui vous correspond.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon">⚡</div>
+          <h3 data-i18n="features.fast">Rapide & Gratuit</h3>
+          <p data-i18n="features.fast.desc">Générez instantanément, copiez en un clic. 100% gratuit, sans inscription.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4 data-i18n="footer.tools">Outils</h4>
+          <a href="/" data-i18n="nav.home">Accueil</a>
           <a href="/tools/character-name.html" data-i18n="nav.character-name">Nom Personnage</a>
           <a href="/tools/username-checker.html" data-i18n="nav.username-checker">Vérifier Pseudo</a>
         </div>
@@ -39,19 +123,30 @@
           <h4 data-i18n="footer.legal">Informations Légales</h4>
           <a href="/legal/privacy.html" data-i18n="nav.privacy">Confidentialité</a>
           <a href="/legal/terms.html" data-i18n="nav.terms">CGU</a>
+        </div>
+      </div>
+
+      <!-- Cross-site links (SEO) -->
+      <div class="cross-links">
+        <strong data-i18n="footer.cross-title">🇬🇧 Free Online Tools:</strong>
+        <a href="https://pseudo-generator.com">Pseudo Generator</a> •
         <a href="https://maze-creator.com">Maze Generator</a> •
         <a href="https://deadline-calculator.com">Deadline Calculator</a> •
         <a href="https://tap-tempo.net">BPM Counter</a>
       </div>
+
       <div class="footer-bottom">
         <p data-i18n="footer.copyright">© 2025 Pseudo Generator. Tous droits réservés.</p>
       </div>
     </div>
   </footer>
+
   <!-- Toast -->
   <div id="toast" class="toast"></div>
+
   <!-- Ad placeholder footer -->
   <!-- Insérer ici le bloc d'annonces AdSense -->
+
   <script src="/js/translator.js"></script>
   <script src="/js/pseudo-generator.js"></script>
 </body>

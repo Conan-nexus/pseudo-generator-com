@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="checker.title">Username Checker</title>
+  <meta name="description" content="Vérifiez la disponibilité d'un pseudo en ligne. Outil gratuit de vérification de nom d'utilisateur.">
+  <meta name="keywords" content="vérifier pseudo disponible, username checker, disponibilité pseudo, nom d'utilisateur libre">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Username Checker - Vérificateur de Pseudo">
+  <meta property="og:description" content="Vérifiez si un pseudo est disponible avant de le choisir.">
+  <meta property="og:url" content="https://pseudo-generator.com/tools/username-checker.html">
+  <meta property="og:type" content="website">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://pseudo-generator.com/tools/username-checker.html">
+
+  <!-- Google AdSense - insérer le code ici -->
+  <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Lang Selector -->
+  <div class="lang-selector">
+    <button class="lang-btn" data-lang="fr" title="Français">🇫🇷</button>
+    <button class="lang-btn" data-lang="en" title="English">🇬🇧</button>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <a href="/" class="logo">🎮 <span>Pseudo Generator</span></a>
+      <nav>
+        <a href="/" data-i18n="nav.home">Accueil</a>
+        <a href="/tools/character-name.html" data-i18n="nav.character-name">Nom Personnage</a>
+        <a href="/tools/username-checker.html" class="active" data-i18n="nav.username-checker">Vérifier Pseudo</a>
+        <a href="/legal/contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <section class="hero">
+      <h1 data-i18n="checker.title">Vérificateur de Disponibilité</h1>
+      <p data-i18n="checker.subtitle">Vérifiez si un pseudo est disponible (simulation de vérification en ligne).</p>
+    </section>
+
+    <!-- Checker Card -->
+    <div class="card">
+      <h2 data-i18n="checker.title">Vérificateur de Disponibilité</h2>
+      <form id="checker-form" onsubmit="return false;">
+        <div class="form-row">
+          <div class="form-group" style="flex: 3;">
+            <label data-i18n="checker.label">Nom d'utilisateur</label>
+            <input type="text" id="checker-input" data-i18n-placeholder="checker.placeholder" placeholder="Entrez un pseudo...">
+          </div>
+          <div class="form-group" style="display: flex; align-items: flex-end; flex: 1;">
+            <button type="button" class="btn btn-primary" id="checker-btn" data-i18n="checker.btn">Vérifier</button>
+          </div>
+        </div>
+      </form>
+
+      <div id="checker-result" class="checker-result"></div>
+      <div id="checker-suggestions" class="results-grid" style="margin-top: 16px;"></div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4 data-i18n="footer.tools">Outils</h4>
+          <a href="/" data-i18n="nav.home">Accueil</a>
+          <a href="/tools/character-name.html" data-i18n="nav.character-name">Nom Personnage</a>
+          <a href="/tools/username-checker.html" data-i18n="nav.username-checker">Vérifier Pseudo</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.legal">Informations Légales</h4>
+          <a href="/legal/privacy.html" data-i18n="nav.privacy">Confidentialité</a>
+          <a href="/legal/terms.html" data-i18n="nav.terms">CGU</a>
+          <a href="/legal/contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+      </div>
+
+      <!-- Cross-site links (SEO) -->
+      <div class="cross-links">
+        <strong data-i18n="footer.cross-title">🇬🇧 Free Online Tools:</strong>
+        <a href="https://pseudo-generator.com">Pseudo Generator</a> •
+        <a href="https://mazegenerator.com">Maze Generator</a> •
+        <a href="https://deadline-calculator.com">Deadline Calculator</a> •
+        <a href="https://bpmcounter.com">BPM Counter</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">© 2025 Pseudo Generator. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div id="toast" class="toast"></div>
+
+  <script src="/js/translator.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const input = document.getElementById('checker-input');
+      const btn = document.getElementById('checker-btn');
+      const result = document.getElementById('checker-result');
+      const suggestions = document.getElementById('checker-suggestions');
+
+      // Taken usernames (simulation)
+      const takenPool = [
+        'admin', 'root', 'user', 'test', 'demo', 'shadow', 'dark', 'night',
+        'dragon', 'phoenix', 'wolf', 'shadowblade', 'darkknight', 'ultrawarrior',
+        'megaboss', 'xero', 'neon', 'ghost', 'void', 'storm'
+      ];
+
+      const suggestionsPool = [
+        'ShadowStrike', 'NeonFury', 'DarkPhoenix', 'CyberWolf', 'MegaBlaze',
+        'PhantomX', 'VoidWalker', 'StormBreaker', 'NightHawk', 'ThunderBolt',
+        'CrystalFang', 'FrostKing', 'VenomSlash', 'OmegaForce', 'TitanPro',
+        'HunterX', 'SlayerOne', 'RapidFire', 'SteelEdge', 'IronClad'
+      ];
+
+      function check() {
+        const username = input.value.trim();
+        if (!username) return;
+
+        result.className = 'checker-result loading';
+        result.innerHTML = `<span class="spinner"></span> ${t('checker.checking')}`;
+        result.style.display = 'block';
+        suggestions.innerHTML = '';
+
+        const delay = 800 + Math.random() * 1200;
+
+        setTimeout(() => {
+          const isTaken = takenPool.includes(username.toLowerCase()) || Math.random() < 0.35;
+
+          if (isTaken) {
+            result.className = 'checker-result taken';
+            result.innerHTML = t('checker.taken', { username });
+            result.style.display = 'block';
+
+            // Show suggestions
+            const count = 5 + Math.floor(Math.random() * 5);
+            const sug = [];
+            const used = new Set();
+            while (sug.length < count) {
+              const s = suggestionsPool[Math.floor(Math.random() * suggestionsPool.length)];
+              let modified = s;
+              if (Math.random() > 0.5) modified += Math.floor(Math.random() * 999);
+              if (!used.has(modified)) {
+                used.add(modified);
+                sug.push(modified);
+              }
+              if (used.size >= 30) break;
+            }
+
+            suggestions.innerHTML = '<p style="color: var(--text-secondary); margin: 12px 0 4px; font-size: 0.9rem;">' + t('checker.suggestions') + '</p>' +
+              sug.map(s =>
+                `<div class="result-item" onclick="document.getElementById('checker-input').value='${s}'; check();" title="${t('generate.click-copy')}">
+                  <span>${s}</span>
+                  <span class="copy-icon">📋</span>
+                </div>`
+              ).join('');
+          } else {
+            result.className = 'checker-result available';
+            result.innerHTML = t('checker.available', { username });
+            result.style.display = 'block';
+            suggestions.innerHTML = '';
+          }
+        }, delay);
+      }
+
+      btn.addEventListener('click', check);
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') check();
+      });
+    });
+  </script>
+</body>
+</html>

@@ -2,5 +2,5 @@
 User-agent: *
 Allow: /
 
-# Sitemap
+# Sitemap - last updated Nov 2026
 Sitemap: https://pseudo-generator.com/sitemap.xml

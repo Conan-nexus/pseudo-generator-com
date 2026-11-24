@@ -6,19 +6,15 @@
   <title data-i18n="char.title">Character Name Generator</title>
   <meta name="description" content="Générateur de nom de personnage RPG. Créez des noms épiques pour vos personnages : elfe, humain, nain, orc ou sorcier.">
   <meta name="keywords" content="générateur nom personnage, nom RPG, générateur elfe, nom fantasy, character name generator">
-
   <!-- Open Graph -->
   <meta property="og:title" content="Character Name Generator - Noms de Personnages RPG">
   <meta property="og:description" content="Créez des noms épiques pour vos personnages RPG avec 5 races différentes.">
   <meta property="og:url" content="https://pseudo-generator.com/tools/character-name.html">
   <meta property="og:type" content="website">
-
   <!-- Canonical -->
   <link rel="canonical" href="https://pseudo-generator.com/tools/character-name.html">
-
   <!-- Google AdSense - insérer le code ici -->
   <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
-
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
@@ -27,7 +23,6 @@
     <button class="lang-btn" data-lang="fr" title="Français">🇫🇷</button>
     <button class="lang-btn" data-lang="en" title="English">🇬🇧</button>
   </div>
-
   <!-- Header -->
   <header>
     <div class="header-inner">
@@ -36,68 +31,6 @@
         <a href="/" data-i18n="nav.home">Accueil</a>
         <a href="/tools/character-name.html" class="active" data-i18n="nav.character-name">Nom Personnage</a>
         <a href="/tools/username-checker.html" data-i18n="nav.username-checker">Vérifier Pseudo</a>
-        <a href="/legal/contact.html" data-i18n="nav.contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- Main -->
-  <main>
-    <section class="hero">
-      <h1 data-i18n="char.title">Générateur de Nom de Personnage</h1>
-      <p data-i18n="char.subtitle">Créez des noms épiques pour vos personnages RPG, histoires et jeux vidéo.</p>
-    </section>
-
-    <!-- Generator Card -->
-    <div class="card">
-      <h2 data-i18n="char.title">Générateur de Nom de Personnage</h2>
-      <form id="char-form" onsubmit="return false;">
-        <div class="form-group">
-          <label data-i18n="char.race">Race</label>
-          <div class="toggle-group">
-            <button type="button" class="toggle-btn active" name="race" data-value="elfe" data-i18n="char.race.elfe">Elfe</button>
-            <button type="button" class="toggle-btn" name="race" data-value="humain" data-i18n="char.race.humain">Humain</button>
-            <button type="button" class="toggle-btn" name="race" data-value="nain" data-i18n="char.race.nain">Nain</button>
-            <button type="button" class="toggle-btn" name="race" data-value="orc" data-i18n="char.race.orc">Orc</button>
-            <button type="button" class="toggle-btn" name="race" data-value="sorcier" data-i18n="char.race.sorcier">Sorcier</button>
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label data-i18n="char.gender">Genre</label>
-          <div class="toggle-group">
-            <button type="button" class="toggle-btn active" name="gender" data-value="any" data-i18n="char.gender.any">Aléatoire</button>
-            <button type="button" class="toggle-btn" name="gender" data-value="male" data-i18n="char.gender.male">Masculin</button>
-            <button type="button" class="toggle-btn" name="gender" data-value="female" data-i18n="char.gender.female">Féminin</button>
-          </div>
-        </div>
-
-        <div class="form-row">
-          <div class="form-group">
-            <label>
-              <input type="checkbox" id="char-title" style="accent-color: var(--accent); margin-right: 6px;">
-              <span data-i18n="char.title-prefix">Ajouter un titre</span>
-            </label>
-          </div>
-          <div class="form-group" style="display: flex; align-items: flex-end;">
-            <button type="button" class="btn btn-primary" id="char-generate-btn" data-i18n="char.btn">Générer des Noms</button>
-          </div>
-        </div>
-      </form>
-
-      <div id="char-results" class="results-grid">
-        <p class="empty-state" data-i18n="generate.empty">Cliquez sur "Générer" pour créer des pseudos</p>
-      </div>
-    </div>
-  </main>
-
-  <!-- Footer -->
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h4 data-i18n="footer.tools">Outils</h4>
-          <a href="/" data-i18n="nav.home">Accueil</a>
           <a href="/tools/character-name.html" data-i18n="nav.character-name">Nom Personnage</a>
           <a href="/tools/username-checker.html" data-i18n="nav.username-checker">Vérifier Pseudo</a>
         </div>
@@ -105,28 +38,17 @@
           <h4 data-i18n="footer.legal">Informations Légales</h4>
           <a href="/legal/privacy.html" data-i18n="nav.privacy">Confidentialité</a>
           <a href="/legal/terms.html" data-i18n="nav.terms">CGU</a>
-          <a href="/legal/contact.html" data-i18n="nav.contact">Contact</a>
-        </div>
-      </div>
-
-      <!-- Cross-site links (SEO) -->
-      <div class="cross-links">
-        <strong data-i18n="footer.cross-title">🇬🇧 Free Online Tools:</strong>
-        <a href="https://pseudo-generator.com">Pseudo Generator</a> •
         <a href="https://maze-creator.com">Maze Generator</a> •
         <a href="https://deadline-calculator.com">Deadline Calculator</a> •
         <a href="https://tap-tempo.net">BPM Counter</a>
       </div>
-
       <div class="footer-bottom">
         <p data-i18n="footer.copyright">© 2025 Pseudo Generator. Tous droits réservés.</p>
       </div>
     </div>
   </footer>
-
   <!-- Toast -->
   <div id="toast" class="toast"></div>
-
   <script src="/js/translator.js"></script>
   <script src="/js/name-generator.js"></script>
 </body>

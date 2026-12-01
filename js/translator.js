@@ -35,6 +35,33 @@ const lang = {
     'features.fast': 'Rapide & Gratuit',
     'features.fast.desc': 'Générez instantanément, copiez en un clic. 100% gratuit, sans inscription.',
 
+    /* How-to Section */
+    'howto.title': 'Comment utiliser le générateur de pseudo ?',
+    'howto.step1': 'Choisissez un style',
+    'howto.step1.desc': 'parmi 5 styles : Gaming, Élite, Dark, Cute ou Funny.',
+    'howto.step2': 'Configurez les options',
+    'howto.step2.desc': 'Activez les chiffres et choisissez le nombre de pseudos (1-50).',
+    'howto.step3': 'Générez',
+    'howto.step3.desc': 'Cliquez sur Générer pour obtenir des combinaisons uniques.',
+    'howto.step4': 'Copiez',
+    'howto.step4.desc': 'Cliquez sur un pseudo pour le copier instantanément.',
+
+    /* FAQ Section */
+    'faq.title': 'Questions fréquentes (FAQ)',
+    'faq.q1': 'Est-ce que le générateur de pseudo est vraiment gratuit ?',
+    'faq.q1.a': 'Oui, 100% gratuit et sans inscription. Aucune limite d\'utilisation.',
+    'faq.q2': 'Combien de styles de pseudos sont disponibles ?',
+    'faq.q2.a': '5 styles : Gaming, Élite, Dark, Cute et Funny. Chaque style utilise des préfixes et suffixes uniques.',
+    'faq.q3': 'Puis-je ajouter des chiffres à mon pseudo ?',
+    'faq.q3.a': 'Oui, activez l\'option "Ajouter des chiffres" pour inclure des nombres aléatoires.',
+    'faq.q4': 'Combien de pseudos puis-je générer à la fois ?',
+    'faq.q4.a': 'Jusqu\'à 50 pseudos par génération. Générez autant de fois que vous le souhaitez.',
+
+    /* Guide */
+    'guide.link': 'Comment choisir le pseudo parfait →',
+    'guide.link.en': 'How to Choose the Perfect Username →',
+    'guide.cta': '📖 Découvrez notre guide complet :',
+
     /* Character Name */
     'char.title': 'Générateur de Nom de Personnage',
     'char.subtitle': 'Créez des noms épiques pour vos personnages RPG, histoires et jeux vidéo.',
@@ -145,6 +172,33 @@ const lang = {
     'features.styles.desc': 'From gaming to cute, find the style that fits you.',
     'features.fast': 'Fast & Free',
     'features.fast.desc': 'Generate instantly, copy with one click. 100% free, no signup.',
+
+    /* How-to Section */
+    'howto.title': 'How to use the Pseudo Generator?',
+    'howto.step1': 'Choose a style',
+    'howto.step1.desc': 'from 5 styles: Gaming, Elite, Dark, Cute or Funny.',
+    'howto.step2': 'Configure options',
+    'howto.step2.desc': 'Enable numbers and choose the number of pseudos (1-50).',
+    'howto.step3': 'Generate',
+    'howto.step3.desc': 'Click Generate to get unique combinations.',
+    'howto.step4': 'Copy',
+    'howto.step4.desc': 'Click on a pseudo to copy it instantly.',
+
+    /* FAQ Section */
+    'faq.title': 'Frequently Asked Questions (FAQ)',
+    'faq.q1': 'Is the username generator really free?',
+    'faq.q1.a': 'Yes, 100% free and no registration required. No usage limits.',
+    'faq.q2': 'How many styles of usernames are available?',
+    'faq.q2.a': '5 styles: Gaming, Elite, Dark, Cute and Funny. Each style uses unique prefixes and suffixes.',
+    'faq.q3': 'Can I add numbers to my username?',
+    'faq.q3.a': 'Yes, enable the "Add numbers" option to include random numbers.',
+    'faq.q4': 'How many usernames can I generate at once?',
+    'faq.q4.a': 'Up to 50 usernames per generation. Generate as many times as you want.',
+
+    /* Guide */
+    'guide.link': 'How to Choose the Perfect Username →',
+    'guide.link.en': 'How to Choose the Perfect Username →',
+    'guide.cta': '📖 Check out our complete guide:',
 
     /* Character Name */
     'char.title': 'Character Name Generator',

@@ -3,4 +3,6 @@
   <url><loc>https://pseudo-generator.com/</loc><priority>1.0</priority></url>
   <url><loc>https://pseudo-generator.com/tools/character-name</loc><priority>0.8</priority></url>
   <url><loc>https://pseudo-generator.com/tools/username-checker</loc><priority>0.8</priority></url>
+  <url><loc>https://pseudo-generator.com/guide/pseudo-generator-guide</loc><priority>0.7</priority></url>
+  <url><loc>https://pseudo-generator.com/guide/guide-pseudo</loc><priority>0.7</priority></url>
 </urlset>

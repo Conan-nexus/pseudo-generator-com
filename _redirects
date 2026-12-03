@@ -1,0 +1,7 @@
+# Redirects for pseudo-generator.com
+/legal/contact.html /404.html 404
+/legal/contact /404.html 404
+/legal/privacy1 /404.html 404
+/legal/privacy.html /legal/privacy 308
+/legal/terms.html /legal/terms 308
+/legal/mentions-legales.html /legal/mentions-legales 308

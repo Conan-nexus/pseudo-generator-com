@@ -77,6 +77,11 @@ const lang = {
     'char.gender.male': 'Masculin',
     'char.gender.female': 'Féminin',
     'char.gender.any': 'Aléatoire',
+    'char.content-title': 'Comment créer un nom de personnage RPG mémorable',
+    'char.content-p1': "Le nom d'un personnage de jeu de rôle est bien plus qu'une simple étiquette. C'est la première impression que vos compagnons d'aventure auront de votre héros, et il donne le ton à toute votre expérience de jeu. Un nom bien choisi renforce l'immersion, révèle la personnalité du personnage et ancre votre héros dans l'univers du jeu. Que vous débutiez une campagne Donjons & Dragons, un jeu vidéo RPG ou une histoire d'écriture créative, le nom que vous choisissez raconte déjà une histoire.",
+    'char.content-p2': "Chaque race possède ses propres conventions et sonorités. Pour un elfe, privilégiez des noms longs et mélodieux comme Aerendyl, Lúthien ou Finrod. Les nains préfèrent des sonorités dures et courtes : Thorin, Durin, Brynja. Les orcs excellent avec des noms gutturaux et percutants : Garok, Morgash, Drog. Les sorciers et magiciens se parent de noms mystérieux évoquant le savoir : Zalthor, Meridia, Alaric. Enfin, les humains offrent la plus grande variété, puisant dans des inspirations médiévales, nordiques ou orientales comme Aldric, Elara ou Kaelen.",
+    'char.content-p3': "Notre générateur de noms de personnages est conçu pour stimuler votre créativité. Sélectionnez d'abord la race de votre personnage, puis choisissez un genre ou laissez le hasard décider. Activez l'option « Ajouter un titre » pour des combinaisons encore plus riches, comme « Sire Aerendyl » ou « Sorcière Meridia ». Générez plusieurs propositions, laissez-vous surprendre, et mixez les résultats pour créer le nom parfait. L'outil est idéal pour les sessions de création de personnage improvisées ou pour surmonter une panne d'inspiration.",
+    'char.content-p4': "Pour que le nom colle parfaitement à l'histoire de votre personnage, posez-vous ces questions : D'où vient-il ? Quel est son trait de caractère dominant ? Son nom doit-il inspirer la crainte, la confiance ou la curiosité ? Un guerrier déchu portera peut-être un nom brisé comme « Kael le Déchu », tandis qu'un sage elfe pourra s'appeler « Elara la Sage ». N'hésitez pas à associer un titre à votre nom généré pour enrichir son histoire. Le bon nom est celui qui vous fait immédiatement penser à votre personnage quand vous l'entendez.",
 
     /* Username Checker */
     'checker.title': 'Vérificateur de Disponibilité',
@@ -88,6 +93,10 @@ const lang = {
     'checker.available': '✅ {username} est disponible !',
     'checker.taken': '❌ {username} n\'est pas disponible.',
     'checker.suggestions': 'Suggestions :',
+    'checker.content-title': 'Pourquoi vérifier la disponibilité de votre pseudo ?',
+    'checker.content-p1': 'Avant de choisir un pseudonyme pour vos jeux vidéo, réseaux sociaux ou forums, il est essentiel de vérifier sa disponibilité. Un pseudo cohérent sur toutes les plateformes renforce votre identité numérique et facilite la reconnaissance par votre communauté. Que vous soyez streamer, créateur de contenu ou simple joueur, utiliser le même nom d\'utilisateur partout permet à vos abonnés de vous retrouver facilement et consolide votre marque personnelle.',
+    'checker.content-p2': 'Utiliser un pseudo déjà pris comporte des risques : confusion avec un autre utilisateur, usurpation d\'identité, ou simplement une image diluée. Si quelqu\'un utilise déjà votre pseudo préféré, vos publications et votre travail peuvent être mélangés avec les siens. C\'est pourquoi il est crucial de vérifier en amont si un nom d\'utilisateur est libre avant de créer vos comptes — surtout si vous comptez développer une présence en ligne professionnelle ou monétiser votre contenu.',
+    'checker.content-p3': 'Notre vérificateur de pseudo vous permet de tester rapidement si un nom d\'utilisateur est disponible. En cas d\'indisponibilité, des suggestions personnalisées vous sont proposées pour trouver des alternatives originales. Simple, rapide et gratuit, cet outil vous accompagne dans le choix du pseudo idéal pour toutes vos plateformes : Twitch, Discord, Twitter, Instagram, TikTok et bien d\'autres.',
 
     /* Legal pages */
     'privacy.title': 'Politique de Confidentialité',
@@ -134,6 +143,14 @@ const lang = {
     'footer.legal': 'Informations Légales',
     'footer.copyright': '© 2025 Pseudo Generator. Tous droits réservés.',
     'footer.cross-title': '🇫🇷 Outils Gratuits en Ligne :',
+
+    /* Why a good username matters */
+    'content.title': 'Pourquoi un bon pseudo est important',
+    'content.p1': "Dans l'univers du gaming, votre pseudo est bien plus qu'un simple nom d'utilisateur : c'est votre carte de visite virtuelle, l'identité par laquelle les autres joueurs vous reconnaissent et se souviennent de vous soir après soir. Un pseudo bien choisi peut devenir une véritable marque personnelle au sein de votre communauté de jeu, renforçant votre réputation et votre crédibilité auprès de vos coéquipiers comme de vos adversaires. Les grands joueurs professionnels le savent bien : un pseudo marquant participe à la construction d'une légende et reste gravé dans les mémoires bien après la fin de la partie.",
+    'content.p2': "Sur les réseaux sociaux et les plateformes professionnelles, le pseudo joue un rôle déterminant dans la construction de votre image de marque personnelle. Que vous soyez créateur de contenu sur YouTube ou Twitch, entrepreneur en devenir, ou simplement actif sur Twitter ou Instagram, un pseudo cohérent et professionnel vous aide à établir une présence numérique reconnaissable et durable. C'est souvent la première chose que les gens voient de vous, et un nom bien pensé transmet immédiatement une impression de sérieux, de créativité et d'authenticité qui donne envie d'en savoir plus sur votre univers.",
+    'content.p3': "Pour créer un pseudo vraiment mémorable, privilégiez la simplicité sans sacrifier l'originalité. Un pseudo court — idéalement entre 4 et 12 caractères — est plus facile à retenir, à taper et à partager avec vos amis. Évitez les séquences de chiffres aléatoires qui nuisent à l'élégance et à la lisibilité du nom, et choisissez un style cohérent avec votre personnalité ou l'univers dans lequel vous évoluez. L'objectif est de trouver le juste équilibre entre créativité et simplicité, pour que votre pseudo soit à la fois unique, facilement identifiable et agréable à lire et à prononcer.",
+    'content.p4': "La première impression en ligne se joue en une fraction de seconde, et votre pseudo en est le vecteur principal. Un pseudo évocateur comme ShadowWing ou LunarFrost projette immédiatement une image, une ambiance et une promesse, tandis qu'un nom générique comme Player123 ou User456 ne laisse aucune trace dans les mémoires. Votre pseudo est souvent le premier filtre que les autres utilisateurs utilisent pour se faire une opinion sur vous, avant même d'avoir échangé un seul mot ou disputé une seule partie. C'est un élément clé de votre identité numérique qui mérite toute votre attention.",
+    'content.p5': "C'est exactement là que notre générateur de pseudo prend tout son sens. Avec cinq styles distincts — Gaming, Élite, Dark, Cute et Funny — et des milliers de combinaisons possibles à portée de clic, vous pouvez trouver le pseudo qui correspond parfaitement à votre univers et à vos aspirations. Que vous cherchiez à dominer dans votre jeu favori, à lancer votre marque personnelle sur les réseaux sociaux ou simplement à exprimer votre créativité sans limite, notre outil gratuit et sans inscription est là pour vous accompagner. Essayez-le dès maintenant et découvrez le pseudo qui vous ressemble vraiment.",
 
     /* Ad placeholders */
     'ad.label': 'Publicité',
@@ -215,6 +232,11 @@ const lang = {
     'char.gender.male': 'Male',
     'char.gender.female': 'Female',
     'char.gender.any': 'Any',
+    'char.content-title': 'How to Create a Memorable RPG Character Name',
+    'char.content-p1': "A role-playing character's name is far more than a simple label. It's the first impression your fellow adventurers will have of your hero, and it sets the tone for your entire gaming experience. A well-chosen name strengthens immersion, reveals the character's personality, and anchors your hero in the game world. Whether you're starting a Dungeons & Dragons campaign, an RPG video game, or a creative writing project, the name you choose already tells a story.",
+    'char.content-p2': "Each race has its own naming conventions and sounds. For an elf, favor long, melodic names like Aerendyl, Lúthien, or Finrod. Dwarves prefer short, hard sounds: Thorin, Durin, Brynja. Orcs excel with guttural, punchy names: Garok, Morgash, Drog. Wizards and sorcerers adorn themselves with mysterious names evoking knowledge: Zalthor, Meridia, Alaric. Finally, humans offer the greatest variety, drawing from medieval, Norse, or Eastern inspirations like Aldric, Elara, or Kaelen.",
+    'char.content-p3': "Our character name generator is designed to spark your creativity. First select your character's race, then choose a gender or let randomness decide. Enable the \"Add a title\" option for even richer combinations, like \"Lord Aerendyl\" or \"Witch Meridia.\" Generate several suggestions, let yourself be surprised, and mix the results to create the perfect name. The tool is ideal for impromptu character creation sessions or overcoming writer's block.",
+    'char.content-p4': "To make sure the name fits your character's backstory perfectly, ask yourself: Where do they come from? What is their dominant personality trait? Should their name inspire fear, trust, or curiosity? A fallen warrior might carry a broken name like \"Kael the Fallen,\" while a wise elf could be called \"Elara the Wise.\" Don't hesitate to pair a title with your generated name to enrich their story. The right name is the one that immediately makes you think of your character when you hear it.",
 
     /* Username Checker */
     'checker.title': 'Username Checker',
@@ -226,6 +248,10 @@ const lang = {
     'checker.available': '✅ {username} is available!',
     'checker.taken': '❌ {username} is not available.',
     'checker.suggestions': 'Suggestions:',
+    'checker.content-title': 'Why Check Your Username Availability?',
+    'checker.content-p1': 'Before choosing a username for your video games, social networks, or forums, it is essential to check its availability. A consistent username across all platforms strengthens your digital identity and makes it easier for your community to recognize you. Whether you are a streamer, content creator, or casual gamer, using the same handle everywhere helps your followers find you easily and builds your personal brand.',
+    'checker.content-p2': 'Using a username that is already taken carries risks: confusion with another user, identity impersonation, or simply a diluted online presence. If someone already uses your preferred handle, your posts and work can get mixed up with theirs. That is why it is crucial to check ahead whether a username is free before creating your accounts — especially if you plan to build a professional online presence or monetize your content.',
+    'checker.content-p3': 'Our username checker lets you quickly test whether a handle is available. If it is taken, personalized suggestions are provided to help you find original alternatives. Simple, fast, and free, this tool helps you choose the perfect username for all your platforms: Twitch, Discord, Twitter, Instagram, TikTok, and many more.',
 
     /* Legal pages */
     'privacy.title': 'Privacy Policy',
@@ -272,6 +298,14 @@ const lang = {
     'footer.legal': 'Legal Info',
     'footer.copyright': '© 2025 Pseudo Generator. All rights reserved.',
     'footer.cross-title': '🇬🇧 Free Online Tools:',
+
+    /* Why a good username matters */
+    'content.title': 'Why a Good Username Matters',
+    'content.p1': "In the gaming world, your username is far more than just a handle — it's your virtual business card, the identity by which other players recognize and remember you night after night. A well-chosen username can become a genuine personal brand within your gaming community, strengthening your reputation and credibility with both teammates and opponents. Top professional players know this well: a memorable username helps build a legend and stays etched in people's minds long after the match is over.",
+    'content.p2': "On social media and professional platforms, your username plays a decisive role in building your personal brand. Whether you're a content creator on YouTube or Twitch, an aspiring entrepreneur, or simply active on Twitter or Instagram, a consistent and professional username helps you establish a recognizable and lasting digital presence. It's often the first thing people see about you, and a thoughtful name immediately conveys an impression of seriousness, creativity, and authenticity that makes others want to learn more about your world.",
+    'content.p3': "To create a truly memorable username, prioritize simplicity without sacrificing originality. A short username — ideally between 4 and 12 characters — is easier to remember, type, and share with friends. Avoid random number sequences that detract from the name's elegance and readability, and choose a style consistent with your personality or the universe you operate in. The goal is to find the right balance between creativity and simplicity, so your username is both unique, easily identifiable, and pleasant to read and pronounce.",
+    'content.p4': "First impressions online happen in a split second, and your username is the main vehicle for them. An evocative name like ShadowWing or LunarFrost immediately projects an image, a mood, and a promise, while a generic name like Player123 or User456 leaves no trace in anyone's memory. Your username is often the first filter other people use to form an opinion about you, before you've exchanged a single word or played a single match. It's a key element of your digital identity that deserves your full attention.",
+    'content.p5': "That's exactly where our username generator comes in. With five distinct styles — Gaming, Elite, Dark, Cute, and Funny — and thousands of possible combinations at your fingertips, you can find the username that perfectly matches your world and your aspirations. Whether you're looking to dominate in your favorite game, launch your personal brand on social media, or simply express your creativity without limits, our free tool with no signup required is here to help. Try it now and discover the username that truly reflects who you are.",
 
     /* Ad placeholders */
     'ad.label': 'Advertisement',

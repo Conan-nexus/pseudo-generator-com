@@ -5,3 +5,7 @@
 /legal/privacy.html /legal/privacy 308
 /legal/terms.html /legal/terms 308
 /legal/mentions-legales.html /legal/mentions-legales 308
+
+# .html tool pages → 308 redirect to clean URL
+/tools/username-checker.html /tools/username-checker 308
+/tools/character-name.html /tools/character-name 308

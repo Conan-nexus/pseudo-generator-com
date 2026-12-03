@@ -13,7 +13,3 @@ Generate unique usernames, gamertags, and RPG character names in seconds.
 - Bilingual FR/EN
 
 Built with vanilla HTML/CSS/JS — everything runs client-side.
-
-## Product Hunt
-
-🚀 [View on Product Hunt](https://www.producthunt.com/)

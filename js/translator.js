@@ -9,6 +9,7 @@ const lang = {
     'nav.privacy': 'Confidentialité',
     'nav.terms': 'CGU',
     'nav.contact': 'Contact',
+    'nav.blog': 'Blog',
 
     /* Home */
     'hero.title': 'Générateur de Pseudo',
@@ -144,6 +145,23 @@ const lang = {
     'footer.copyright': '© 2025 Pseudo Generator. Tous droits réservés.',
     'footer.cross-title': '🇫🇷 Outils Gratuits en Ligne :',
 
+    /* Blog */
+    'blog.title': 'Blog Pseudo Generator',
+    'blog.subtitle': 'Conseils, astuces et idées pour trouver le pseudo parfait',
+    'blog.post1.title': 'Comment choisir le pseudo parfait',
+    'blog.post1.desc': 'Guide complet pour choisir un pseudo gaming ou réseaux sociaux : critères, astuces et conseils pratiques.',
+    'blog.post2.title': 'Idées de pseudos originaux',
+    'blog.post2.desc': 'Inspirez-vous avec des idées créatives de pseudos pour vous démarquer en 2026 sur toutes les plateformes.',
+    'blog.post3.title': 'How to Choose the Perfect Username',
+    'blog.post3.desc': 'Complete guide to picking the best username for gaming and social media: criteria, tips, and practical advice.',
+    'blog.post4.title': 'Creative Username Ideas',
+    'blog.post4.desc': 'Get inspired with creative username ideas to stand out online in 2026 across all platforms.',
+    'blog.readmore': 'Lire l\'article →',
+    'blog.readmore.en': 'Read article →',
+    'blog.cta.title': 'Prêt à trouver le pseudo parfait ?',
+    'blog.cta.desc': 'Utilisez notre générateur de pseudo gratuit pour créer des milliers de combinaisons uniques en un clic.',
+    'blog.cta.btn': 'Générer un pseudo maintenant →',
+
     /* Why a good username matters */
     'content.title': 'Pourquoi un bon pseudo est important',
     'content.p1': "Dans l'univers du gaming, votre pseudo est bien plus qu'un simple nom d'utilisateur : c'est votre carte de visite virtuelle, l'identité par laquelle les autres joueurs vous reconnaissent et se souviennent de vous soir après soir. Un pseudo bien choisi peut devenir une véritable marque personnelle au sein de votre communauté de jeu, renforçant votre réputation et votre crédibilité auprès de vos coéquipiers comme de vos adversaires. Les grands joueurs professionnels le savent bien : un pseudo marquant participe à la construction d'une légende et reste gravé dans les mémoires bien après la fin de la partie.",
@@ -164,6 +182,7 @@ const lang = {
     'nav.privacy': 'Privacy',
     'nav.terms': 'Terms',
     'nav.contact': 'Contact',
+    'nav.blog': 'Blog',
 
     /* Home */
     'hero.title': 'Pseudo Generator',
@@ -298,6 +317,23 @@ const lang = {
     'footer.legal': 'Legal Info',
     'footer.copyright': '© 2025 Pseudo Generator. All rights reserved.',
     'footer.cross-title': '🇬🇧 Free Online Tools:',
+
+    /* Blog */
+    'blog.title': 'Pseudo Generator Blog',
+    'blog.subtitle': 'Tips, advice, and ideas for finding the perfect username',
+    'blog.post1.title': 'Comment choisir le pseudo parfait',
+    'blog.post1.desc': 'Guide complet pour choisir un pseudo gaming ou réseaux sociaux : critères, astuces et conseils pratiques.',
+    'blog.post2.title': 'Idées de pseudos originaux',
+    'blog.post2.desc': 'Inspirez-vous avec des idées créatives de pseudos pour vous démarquer en 2026 sur toutes les plateformes.',
+    'blog.post3.title': 'How to Choose the Perfect Username',
+    'blog.post3.desc': 'Complete guide to picking the best username for gaming and social media: criteria, tips, and practical advice.',
+    'blog.post4.title': 'Creative Username Ideas',
+    'blog.post4.desc': 'Get inspired with creative username ideas to stand out online in 2026 across all platforms.',
+    'blog.readmore': 'Lire l\'article →',
+    'blog.readmore.en': 'Read article →',
+    'blog.cta.title': 'Ready to find the perfect username?',
+    'blog.cta.desc': 'Use our free username generator to create thousands of unique combinations in one click.',
+    'blog.cta.btn': 'Generate a username now →',
 
     /* Why a good username matters */
     'content.title': 'Why a Good Username Matters',

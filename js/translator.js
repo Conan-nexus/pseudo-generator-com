@@ -25,7 +25,7 @@ const lang = {
     'tip4-text': 'Visitez la page Guide pour des instructions détaillées et des conseils d\'utilisation avancés.',
 
     /* Home */
-    'hero.title': 'Générateur de Pseudo',
+    'hero.title': 'Générateur de Pseudo Gratuit — Username & Gamertag Generator',
     'hero.subtitle': 'Trouvez le pseudo parfait pour le gaming, les réseaux sociaux et plus encore. Cinq styles uniques, des milliers de combinaisons.',
     'generate.title': 'Générateur de Pseudo',
     'generate.style': 'Style',
@@ -211,7 +211,7 @@ const lang = {
     'tip4-text': 'Visit the Guide page for detailed instructions and advanced usage tips.',
 
     /* Home */
-    'hero.title': 'Pseudo Generator',
+    'hero.title': 'Pseudo Generator — Free Username & Gamertag Generator',
     'hero.subtitle': 'Find the perfect username for gaming, social media, and more. Five unique styles, thousands of combinations.',
     'generate.title': 'Pseudo Generator',
     'generate.style': 'Style',

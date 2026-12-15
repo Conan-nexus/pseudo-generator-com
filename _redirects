@@ -9,3 +9,7 @@
 # .html tool pages → 308 redirect to clean URL
 /tools/username-checker.html /tools/username-checker 308
 /tools/character-name.html /tools/character-name 308
+
+# Guide clean URLs → serve .html files (internal rewrite)
+/guide/pseudo-generator-guide /guide/pseudo-generator-guide.html 200
+/guide/guide-pseudo /guide/guide-pseudo.html 200

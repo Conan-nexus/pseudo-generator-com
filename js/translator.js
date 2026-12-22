@@ -185,6 +185,9 @@ const lang = {
 
     /* Ad placeholders */
     'ad.label': 'Publicité',
+
+    // GEO
+    'geo_def': 'Un <strong>générateur de pseudo</strong> est un outil en ligne gratuit qui crée des pseudos et noms d\'utilisateur uniques et originaux. Les gamers, streamers et utilisateurs de réseaux sociaux l\'utilisent pour trouver des identités en ligne mémorables dans différents styles — gaming, élite, dark, cute et funny.',
   },
 
   en: {
@@ -371,6 +374,9 @@ const lang = {
 
     /* Ad placeholders */
     'ad.label': 'Advertisement',
+
+    // GEO
+    'geo_def': 'A <strong>pseudo generator</strong> (username generator) is a free online tool that creates unique, creative usernames and gamertags. Gamers, streamers, and social media users use it to find available, memorable online identities across different styles — gaming, elite, dark, cute, and funny.',
   }
 };
 

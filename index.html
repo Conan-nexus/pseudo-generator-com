@@ -25,14 +25,27 @@
 
   <link rel="stylesheet" href="/css/style.css">
 
-  <!-- Schema.org HowTo + FAQ -->
+  <!-- ====== GEO: JSON-LD Structured Data for AI & Search Engines ====== -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Pseudo Generator - Générateur de Pseudo Gratuit",
+    "@type": ["WebApplication", "SoftwareApplication"],
+    "name": "Pseudo Generator — Générateur de Pseudo Gratuit",
     "description": "Générateur de pseudo gratuit et sans inscription. Gaming, élite, dark, cute, funny — des milliers de combinaisons uniques en un clic.",
     "url": "https://pseudo-generator.com",
+    "applicationCategory": "Utilities",
+    "operatingSystem": "All",
+    "browserRequirements": "JavaScript",
+    "author": {
+      "@type": "Organization",
+      "name": "Conan Holding",
+      "url": "https://conan-nexus.com"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
     "mainEntity": [
       {
         "@type": "HowTo",
@@ -76,6 +89,18 @@
         ]
       }
     ]
+  }
+  </script>
+
+  <!-- GEO: DefinedTerm for AI citations -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "Pseudo Generator (Username Generator)",
+    "description": "A pseudo generator (username generator) is a free online tool that creates unique, creative usernames or gamertags by combining prefixes and suffixes across different styles. Used by gamers and social media users to find available, memorable online identities.",
+    "inDefinedTermSet": "Online Identity",
+    "url": "https://pseudo-generator.com/"
   }
   </script>
 </head>
@@ -166,6 +191,9 @@
         </div>
       </div>
     </section>
+
+    <!-- GEO: Clear definition for AI citation -->
+    <p style="font-size: 0.95rem; color: #666; margin-bottom: 1.5rem; line-height: 1.6;" data-i18n="geo_def">A <strong>pseudo generator</strong> (username generator) is a free online tool that creates unique, creative usernames and gamertags. Gamers, streamers, and social media users use it to find available, memorable online identities across different styles — gaming, elite, dark, cute, and funny.</p>
 
     <!-- How-to Section -->
     <section class="card">
